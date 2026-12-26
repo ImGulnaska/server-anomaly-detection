@@ -1,0 +1,7 @@
+services:
+  anomaly-detector:
+    build: .
+    container_name: anomaly_detector
+    ports:
+      - "8501:8501"
+    restart: unless-stopped

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# Local datasets
+data/*
+!data/README.md
+train.csv
+test.csv
+test_smd.csv
+empty.csv
+
+# Temporary files
+*.log
+*.tmp
+
+# Keep trained model artifacts
+!models/
+!models/*.onnx
+!models/*.pkl
+!models/*.json
